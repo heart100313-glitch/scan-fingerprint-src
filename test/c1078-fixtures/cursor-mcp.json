@@ -1,0 +1,17 @@
+{
+  "mcp": {
+    "servers": {
+      "postgres": {
+        "command": "npx",
+        "args": ["-y", "@bytebase/dbhub", "--dsn", "postgresql://user:REPLACE_ME@localhost:5432/appdb"],
+        "disabled": false,
+        "timeout": 60
+      },
+      "brave-search": {
+        "command": "npx",
+        "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+        "env": {"BRAVE_API_KEY": "REPLACE_ME"}
+      }
+    }
+  }
+}

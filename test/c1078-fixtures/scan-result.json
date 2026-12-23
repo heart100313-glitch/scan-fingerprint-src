@@ -1,0 +1,13 @@
+{
+  "url": "https://example.com/mcp",
+  "score": 62,
+  "verdict": "CAUTION",
+  "findings": [
+    {"rule": "missing-auth", "severity": "high", "why": "no auth header on remote endpoint", "tool": "static_scan"},
+    {"rule": "tls-old", "severity": "medium", "why": "TLS 1.1 offered", "tool": "probe"}
+  ],
+  "reasoning": "two findings, no criticals",
+  "fingerprint": null,
+  "error": null,
+  "generated_at": "2026-12-23T08:00:00Z"
+}

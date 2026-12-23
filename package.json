@@ -1,0 +1,44 @@
+{
+  "name": "scan-fingerprint",
+  "version": "0.1.0",
+  "description": "Zero-dependency stable JSON fingerprinting and verdict/scan-result normalization for agent-scan style pipelines (npm-name-probe /check verdicts, agent-scan findings, stable diffs). Byte-stable output across runs - fixes the on-change cron hash-fires-on-nondeterminism pain point.",
+  "keywords": [
+    "fingerprint",
+    "canonicalize",
+    "normalize",
+    "npm-name",
+    "agent-scan",
+    "diff",
+    "deterministic",
+    "stable-json"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "USAGE.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heart100313-glitch/scan-fingerprint.git"
+  }
+}

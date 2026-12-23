@@ -1,0 +1,9 @@
+{
+  "OPENAI_API_KEY": "sk-REPLACE-REPLACE-REPLACE-REPLACE",
+  "ANTHROPIC_API_KEY": "sk-ant-REPLACE-REPLACE",
+  "MODEL": "claude-sonnet-4-5",
+  "MAX_TOKENS": "4096",
+  "LOG_LEVEL": "info",
+  "RATE_LIMIT_RPM": "60",
+  "FEATURE_FLAGS": {"streaming": true, "tools": true, "citations": false}
+}

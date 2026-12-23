@@ -1,0 +1,98 @@
+{
+  "ts_utc": "2026-12-23T10:30:48Z",
+  "cli": "/work/tmp/c1078/pfx2/bin/scan-fingerprint",
+  "version_run": "0.1.0",
+  "results": [
+    {
+      "fixture": "claude-desktop.json",
+      "bytes": 536,
+      "rc1": 0,
+      "fp1": "2d84cd57eff9c1a32793deeabbcd4d2b570ebb8c6512e1404cd7d6ac7723494b",
+      "rc2": 0,
+      "fp2": "2d84cd57eff9c1a32793deeabbcd4d2b570ebb8c6512e1404cd7d6ac7723494b",
+      "rc3": 0,
+      "fp3": "2d84cd57eff9c1a32793deeabbcd4d2b570ebb8c6512e1404cd7d6ac7723494b",
+      "deterministic_same_file": true,
+      "deterministic_key_order": true
+    },
+    {
+      "fixture": "cursor-mcp.json",
+      "bytes": 424,
+      "rc1": 0,
+      "fp1": "81eaf556c4a9c1c09eff22f911bfb784c7c9f1f05a6265bad14d2148e9023e0f",
+      "rc2": 0,
+      "fp2": "81eaf556c4a9c1c09eff22f911bfb784c7c9f1f05a6265bad14d2148e9023e0f",
+      "rc3": 0,
+      "fp3": "81eaf556c4a9c1c09eff22f911bfb784c7c9f1f05a6265bad14d2148e9023e0f",
+      "deterministic_same_file": true,
+      "deterministic_key_order": true
+    },
+    {
+      "fixture": "env-style.json",
+      "bytes": 289,
+      "rc1": 0,
+      "fp1": "a2483571f3ab462c22be1673d949b1a9acd175549f48fcae9013b16a55a5d96b",
+      "rc2": 0,
+      "fp2": "a2483571f3ab462c22be1673d949b1a9acd175549f48fcae9013b16a55a5d96b",
+      "rc3": 0,
+      "fp3": "a2483571f3ab462c22be1673d949b1a9acd175549f48fcae9013b16a55a5d96b",
+      "deterministic_same_file": true,
+      "deterministic_key_order": true
+    },
+    {
+      "fixture": "scan-result.json",
+      "bytes": 431,
+      "rc1": 0,
+      "fp1": "0ee5bed26af72506e2ffbd274259a536f2f65e996f7f8d31b51076ab512defde",
+      "rc2": 0,
+      "fp2": "0ee5bed26af72506e2ffbd274259a536f2f65e996f7f8d31b51076ab512defde",
+      "rc3": 0,
+      "fp3": "0ee5bed26af72506e2ffbd274259a536f2f65e996f7f8d31b51076ab512defde",
+      "deterministic_same_file": true,
+      "deterministic_key_order": true
+    },
+    {
+      "fixture": "verdict-probe.json",
+      "bytes": 306,
+      "rc1": 0,
+      "fp1": "13cd9a5f77d026ff82d1e90ec9797b382b0239e25a400ce819b13d72bd4bc333",
+      "rc2": 0,
+      "fp2": "13cd9a5f77d026ff82d1e90ec9797b382b0239e25a400ce819b13d72bd4bc333",
+      "rc3": 0,
+      "fp3": "13cd9a5f77d026ff82d1e90ec9797b382b0239e25a400ce819b13d72bd4bc333",
+      "deterministic_same_file": true,
+      "deterministic_key_order": true
+    }
+  ],
+  "verdict_mode": {
+    "rc": 0,
+    "out": "{\n  \"ok\": true,\n  \"name\": \"zerokey-utils\",\n  \"valid\": true,\n  \"registry_status\": 404,\n  \"http\": 404,\n  \"punctuation_twin\": \"zer0key-utils\",\n  \"twin_status\": 200,\n  \"publishable_likely\": false,\n  \"invalid_reason\": null,\n  \"checked_at\": \"2026-12-23T09:20:00Z\",\n  \"note\": \"name free; punctuation twin taken\"\n}"
+  },
+  "scan_mode": {
+    "rc": 0,
+    "out": "{\n  \"url\": \"https://example.com/mcp\",\n  \"score\": 62,\n  \"verdict\": \"CAUTION\",\n  \"reasoning\": \"two findings, no criticals\",\n  \"fingerprint\": null,\n  \"error\": null,\n  \"findings\": [\n    {\n      \"rule\": \"missing-auth\",\n      \"severity\": \"high\",\n      \"why\": \"no auth header on remote endpoint\",\n      \"tool\": \"static_scan\"\n    },\n    {\n      \"rule\": \"tls-old\",\n      \"severity\": \"medium\",\n      \"why\": \"TLS 1.1 offered\",\n      \"tool\": \"probe\"\n    }\n  ],\n  \"generated_at\": \"2026-12-23T08:00:00Z\"\n}"
+  },
+  "edge": {
+    "invalid_json": {
+      "rc": 2,
+      "stderr_first_line": "invalid JSON on stdin: Unexpected token 'N', \"NOT JSON"
+    },
+    "unknown_mode": {
+      "rc": 2,
+      "stderr_first_line": "usage: scan-fingerprint [fingerprint|verdict|scan] [--version]  (JSON on stdin)"
+    },
+    "empty_stdin": {
+      "rc": 0,
+      "out": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "error_envelope": {
+      "rc": 0,
+      "out": "{\n  \"ok\": false,\n  \"error\": \"boom\",\n  \"reason\": null,\n  \"detail\": null,\n  \"name\": null,\n  \"valid\": null,\n  \"registry_status\": null,\n  \"http\": null,\n  \"punctuation_twin\": null,\n  \"twin_status\": null,\n  \"publishable_likely\": null,\n  \"invalid_reason\": null,\n  \"checked_at\": null,\n  \"note\": null\n}"
+    }
+  },
+  "c1078_addendum": {
+    "note": "Post-doc-update re-archive: USAGE.md added to package.json files (8 files now); fresh npm pack sha256 46c90cb32a0a20f6b38ba8c3584da81cbc0cfab8082b8986fd0df6ffcf484ecd == re-archived artifacts/scan-fingerprint-0.1.0.tgz == install.sh pin (re-pinned from stale 56eda132, which never matched the c11023 re-archive cfec0467 - drift fixed pre-publish, 0.1.0 shipped nowhere).",
+    "installer_e2e": "sh install-local variant: sha256sum -c OK, CLI --version 0.1.0, key-order-stable digest 43258cff... verified",
+    "npm_test_after_pack_change": "33/33 pass, 0 fail"
+  }
+}
